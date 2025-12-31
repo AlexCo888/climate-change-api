@@ -10,9 +10,9 @@
   "author": "AlexCo888",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.23.0",
+    "axios": "^0.30.2",
     "cheerio": "^1.0.0-rc.10",
-    "express": "^4.17.1",
-    "nodemon": "^2.0.13"
+    "express": "^4.22.0",
+    "nodemon": "^3.1.11"
   }
 }
